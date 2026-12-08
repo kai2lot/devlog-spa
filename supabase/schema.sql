@@ -14,7 +14,11 @@ create table if not exists public.items (
   updated_at timestamptz not null default now()
 );
 
--- 미션 요구사항 기준: 인증 없이 공개 CRUD 테스트 가능하도록 RLS 정책 구성
+-- 미션 요구사항 기준: 인증 없이 공개 CRUD 테스트 가능하도록 권한 및 RLS 정책 구성
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on public.items to anon, authenticated;
+grant usage, select on all sequences in schema public to anon, authenticated;
+
 alter table public.items enable row level security;
 
 drop policy if exists "Public full access for items" on public.items;
