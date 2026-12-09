@@ -6,8 +6,8 @@ React 18 기반 SPA 라우팅, 13종 재사용 UI 컴포넌트 분리, 커스텀
 ---
 
 ## 🌐 배포 URL & 저장소
-- **배포 URL (Vercel/Netlify)**: *(배포 완료 후 URL 기입)*
-- **GitHub 저장소**: `https://github.com/kai2lot/devlog-spa`
+- **배포 URL (Vercel)**: https://devlog-spa.vercel.app
+- **GitHub 저장소**: https://github.com/kai2lot/devlog-spa
 
 ---
 

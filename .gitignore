@@ -4,6 +4,7 @@ node_modules/
 # Build output
 dist/
 dist-ssr/
+.vercel/
 
 # Environment variables (NEVER commit real API keys)
 .env
@@ -16,3 +17,6 @@ dist-ssr/
 .DS_Store
 Thumbs.db
 *.log
+
+.vercel
+.env*
